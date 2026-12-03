@@ -26,7 +26,7 @@ function createParticle(index, startFromCurrent = false) {
     } else {
       size = 5 + Math.random() * 2 * (Math.random()*10);
     }
-    const duration = 4000 + Math.random() * 6000;
+    const duration = 12000 + Math.random() * 18000;
     let opacity
     if (USE_SNOWFLAKE_IMAGE) {
       opacity = 0.6 + Math.random() * 0.4; // 0.6-1.0
